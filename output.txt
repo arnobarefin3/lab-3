@@ -1,0 +1,4 @@
+--- Student Details ---
+ID:   20261045
+Name: Nadia Rahman
+CGPA: 3.88
